@@ -5,3 +5,5 @@
 
 ![Пример](data_for_readme/segm_all.png)
 
+![Пример](data_for_readme/output_loss.png)
+
